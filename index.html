@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mộc An - bàn ghế gỗ, bàn ăn và nội thất quán cafe, nhà hàng với thiết kế tinh tế, bền đẹp.">
+  <meta name="theme-color" content="#f6f3ed">
+  <title>Mộc An | Bàn ghế cho không gian sống</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">Giao hàng toàn quốc · Tư vấn chọn bàn ghế miễn phí</div>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo" aria-label="Mộc An - Trang chủ">MỘC AN<span>.</span></a>
+      <nav class="nav" aria-label="Điều hướng chính">
+        <a href="#products">Sản phẩm</a>
+        <a href="#categories">Danh mục</a>
+        <a href="#about">Câu chuyện Mộc An</a>
+        <a href="#contact">Liên hệ</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" id="searchBtn" type="button" aria-label="Mở tìm kiếm">⌕</button>
+        <button class="cart-btn" id="cartBtn" type="button" aria-label="Mở giỏ hàng">Giỏ hàng <span id="cartCount">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <div class="search-box" id="searchBox">
+    <div class="container search-inner">
+      <label class="sr-only" for="searchInput">Tìm sản phẩm</label>
+      <input type="search" id="searchInput" placeholder="Tìm bàn ăn, ghế cafe..." autocomplete="off">
+      <button id="closeSearch" type="button" aria-label="Đóng tìm kiếm">×</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <span class="eyebrow"><span class="eyebrow-line"></span> NỘI THẤT GỖ · THIẾT KẾ CHO BẠN</span>
+          <h1>Chạm vào<br><em>chất mộc.</em></h1>
+          <p>Những bộ bàn ghế được chọn lựa để mỗi bữa cơm thêm ấm, mỗi góc nhỏ thêm duyên.</p>
+          <div class="hero-buttons">
+            <a href="#products" class="btn btn-dark">Khám phá sản phẩm <span aria-hidden="true">↗</span></a>
+            <a href="#categories" class="text-link">Tìm theo không gian <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hero-note"><span class="note-mark">✳</span><span>Chất liệu tuyển chọn<br><strong>Đẹp bền theo năm tháng</strong></span></div>
+        </div>
+        <div class="hero-visual">
+          <img src="assets/1797520484103_3604540254625797001_3604540254625797001_46aa58cc7d599992e49fa00c74e6dfb9.jpg" alt="Không gian bàn ăn gỗ sáng màu với ghế tựa thanh lịch">
+          <div class="hero-caption"><span>01 / 03</span><span>Không gian sum vầy</span></div>
+          <div class="hero-seal">MỘC<br>AN</div>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>THIẾT KẾ TỪ SỰ GIẢN DỊ</span><span>01 — 10 SẢN PHẨM ĐƯỢC TUYỂN CHỌN</span></div>
+    </section>
+
+    <section class="categories section-pad" id="categories">
+      <div class="container">
+        <div class="section-heading">
+          <div><span class="eyebrow">CHỌN THEO KHÔNG GIAN</span><h2>Mỗi nơi, một <em>cảm hứng.</em></h2></div>
+          <p>Tìm kiểu bàn ghế phù hợp với nhịp sống và không gian của bạn.</p>
+        </div>
+        <div class="category-grid">
+          <button class="category-card" type="button" onclick="filterCategory('Bàn ăn gia đình')">
+            <img src="assets/1797520484160_3604540254625797001_3604540254625797001_cea831fff8582f5188efc57046a81b66.jpg" alt="Bộ bàn ghế ăn mặt đá sáng màu">
+            <span class="category-index">01</span><span class="category-title">Bàn ăn gia đình</span><span class="category-arrow">↗</span>
+          </button>
+          <button class="category-card" type="button" onclick="filterCategory('Bàn ghế quán cafe')">
+            <img src="assets/1797520484195_3604540254625797001_3604540254625797001_bc74e1fef5a7b1a778e6e167e30bfd0b.jpg" alt="Bàn tròn và ghế mây trong không gian cafe">
+            <span class="category-index">02</span><span class="category-title">Cafe &amp; nhà hàng</span><span class="category-arrow">↗</span>
+          </button>
+          <button class="category-card" type="button" onclick="filterCategory('Sofa nhà hàng')">
+            <img src="assets/1797520484179_3604540254625797001_3604540254625797001_6f19ab521f251985d7a1a80a3f6888a5.jpg" alt="Sofa băng xanh olive cùng bàn ăn gỗ">
+            <span class="category-index">03</span><span class="category-title">Sofa &amp; ghế băng</span><span class="category-arrow">↗</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section section-pad" id="products">
+      <div class="container">
+        <div class="section-heading products-heading">
+          <div><span class="eyebrow">BỘ SƯU TẬP MỘC AN</span><h2>Bàn ghế được <em>yêu thích.</em></h2></div>
+          <p>Từ bữa cơm gia đình đến góc cafe quen, chọn món phù hợp với bạn.</p>
+        </div>
+        <div class="product-controls">
+          <label class="sr-only" for="categoryFilter">Lọc theo danh mục</label>
+          <select id="categoryFilter" onchange="applyFilters()">
+            <option value="all">Tất cả danh mục</option>
+            <option value="Bàn ăn gia đình">Bàn ăn gia đình</option>
+            <option value="Bàn ghế nhà hàng">Bàn ghế nhà hàng</option>
+            <option value="Bàn ghế quán cafe">Bàn ghế quán cafe</option>
+            <option value="Sofa nhà hàng">Sofa nhà hàng</option>
+            <option value="Ghế">Ghế đơn</option>
+          </select>
+          <label class="sr-only" for="sortSelect">Sắp xếp sản phẩm</label>
+          <select id="sortSelect" onchange="applyFilters()">
+            <option value="default">Sắp xếp: Mặc định</option>
+            <option value="price-low">Giá thấp đến cao</option>
+            <option value="price-high">Giá cao đến thấp</option>
+            <option value="name">Tên A đến Z</option>
+          </select>
+        </div>
+        <div id="productGrid" class="product-grid"></div>
+        <div id="emptyProducts" class="empty-products">Chưa tìm thấy sản phẩm phù hợp. Hãy thử từ khóa khác.</div>
+      </div>
+    </section>
+
+    <section class="craft">
+      <div class="container craft-inner">
+        <div class="craft-image"><img src="assets/1797520484149_3604540254625797001_3604540254625797001_7ff594aa4070c7d7d4fafe270ec02a10.jpg" alt="Khu vực ghế băng và bàn gỗ trong quán"></div>
+        <div class="craft-copy"><span class="eyebrow">GỬI GẮM TRONG TỪNG CHI TIẾT</span><h2>Không chỉ là món đồ.<br><em>Là nơi mình muốn ngồi lâu hơn.</em></h2><p>Mộc An chọn những thiết kế cân bằng giữa công năng và cảm xúc, để bàn ghế vừa vặn với ngôi nhà, quán nhỏ hay không gian kinh doanh của bạn.</p><a href="#about" class="text-link">Tìm hiểu về Mộc An <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="service-strip">
+      <div class="container service-grid">
+        <div><span>01</span><p><strong>Tư vấn tận tâm</strong><br>Chọn kích thước theo không gian</p></div>
+        <div><span>02</span><p><strong>Giao hàng toàn quốc</strong><br>Hỗ trợ sắp xếp lịch giao</p></div>
+        <div><span>03</span><p><strong>Chăm chút chất lượng</strong><br>Thông tin sản phẩm rõ ràng</p></div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about">
+      <div class="container about-grid">
+        <div><span class="eyebrow">CÂU CHUYỆN MỘC AN</span><h2>Để căn nhà<br>thêm <em>gần nhau.</em></h2></div>
+        <div><p>Mộc An bắt đầu từ mong muốn tìm những món nội thất mộc mạc, hữu dụng và đủ đẹp để đồng hành lâu dài. Chúng tôi tuyển chọn bàn ghế cho gia đình, quán cafe và nhà hàng với nhiều phong cách, chất liệu và cấu hình.</p><p>Cần tư vấn theo diện tích hoặc số chỗ ngồi? Hãy gọi cho chúng tôi để cùng tìm lựa chọn phù hợp.</p><a class="btn btn-outline" href="#contact">Liên hệ tư vấn</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div><a href="index.html" class="logo footer-logo">MỘC AN<span>.</span></a><p>Bàn ghế cho những khoảng thời gian đáng nhớ.</p></div>
+      <div><h3>Khám phá</h3><a href="#products">Sản phẩm</a><a href="#categories">Danh mục</a><a href="#about">Về Mộc An</a></div>
+      <div><h3>Hỗ trợ</h3><a href="#contact">Giao hàng &amp; lắp đặt</a><a href="#contact">Tư vấn kích thước</a><a href="#contact">Chính sách đổi trả</a></div>
+      <div><h3>Liên hệ</h3><a href="tel:0900000000">0900 000 000</a><a href="mailto:xinchao@mocan.vn">xinchao@mocan.vn</a><p>Việt Nam</p></div>
+    </div>
+    <div class="container footer-bottom"><span>© 2026 Mộc An. Bàn ghế và nội thất.</span><span>Được chọn bằng sự chăm chút.</span></div>
+  </footer>
+
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-overlay" onclick="closeProductModal()"></div>
+    <div class="modal-content" role="dialog" aria-modal="true" aria-labelledby="modalName">
+      <button class="modal-close" type="button" onclick="closeProductModal()" aria-label="Đóng">×</button>
+      <div class="modal-image-wrap"><img id="modalImage" src="" alt=""></div>
+      <div class="modal-details">
+        <span class="eyebrow" id="modalCategory"></span>
+        <h2 id="modalName"></h2>
+        <div class="modal-prices"><strong id="modalPrice"></strong><del id="modalOldPrice"></del></div>
+        <p id="modalDescription"></p>
+        <label for="sizeSelect">Kích thước / cấu hình</label>
+        <select id="sizeSelect"><option value="">Chọn kích thước / cấu hình</option></select>
+        <button class="btn btn-dark modal-add" type="button" onclick="addToCart(Number(document.getElementById('productModal').dataset.productId), document.getElementById('sizeSelect').value)">Thêm vào giỏ hàng</button>
+        <small>Giá sản phẩm chưa bao gồm phí vận chuyển.</small>
+      </div>
+    </div>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Giỏ hàng">
+    <div class="cart-header"><div><span class="eyebrow">ĐƠN HÀNG CỦA BẠN</span><h2>Giỏ hàng</h2></div><button id="closeCart" type="button" aria-label="Đóng giỏ hàng">×</button></div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-empty" id="cartEmpty"><span>🪑</span><p>Giỏ hàng đang trống.</p><button class="text-link" type="button" onclick="closeCart()">Tiếp tục xem sản phẩm →</button></div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total"><span>Tạm tính</span><strong id="cartTotal">0₫</strong></div>
+      <p>Phí vận chuyển sẽ được xác nhận khi đặt hàng.</p>
+      <button class="btn btn-dark checkout-btn" type="button" onclick="checkout()">Tiến hành đặt hàng <span aria-hidden="true">→</span></button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
